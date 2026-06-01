@@ -1,0 +1,1132 @@
+
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>大王圣明商业零售社群 · 活动记录</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@700;900&display=swap" rel="stylesheet">
+  <style>
+    @font-face {
+      font-family: 'HuangYiTian';
+      src: url('mpttgbxi-黄怡甜手写体.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+  </style>
+  <style>
+    :root {
+      --bg: oklch(97% 0.008 70);
+      --surface: oklch(100% 0 0);
+      --fg: oklch(18% 0.02 50);
+      --muted: oklch(50% 0.015 50);
+      --border: oklch(90% 0.008 70);
+      --accent: oklch(58% 0.18 30);
+      --accent-warm: oklch(65% 0.16 55);
+      --accent-deep: oklch(48% 0.15 20);
+
+      --font-display: 'Noto Serif SC', 'Songti SC', 'STSong', serif;
+      --font-body: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: var(--font-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ========== HEADER ========== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: oklch(22% 0.03 30);
+      color: oklch(95% 0.005 70);
+      border-bottom: 3px solid var(--accent);
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .logo-mark {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+    }
+    .logo-mark img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .site-title {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    /* ========== COMMUNITY INTRO ========== */
+    .community-intro {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 64px 24px 56px;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 85% 15%, oklch(92% 0.04 50 / 0.4) 0%, transparent 55%),
+        radial-gradient(ellipse at 10% 85%, oklch(94% 0.025 30 / 0.25) 0%, transparent 50%);
+    }
+
+    .intro-deco-phrase {
+      position: absolute;
+      top: 10px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: clamp(4px, 0.8vw, 10px);
+      font-family: var(--font-display);
+      font-weight: 900;
+      line-height: 1;
+      pointer-events: none;
+      user-select: none;
+      z-index: 0;
+      opacity: 0.07;
+    }
+    .intro-deco-phrase .deco-group {
+      display: flex;
+      align-items: baseline;
+      gap: 2px;
+    }
+    .intro-deco-phrase .deco-sm {
+      font-size: clamp(28px, 4vw, 52px);
+      font-weight: 700;
+    }
+    .intro-deco-phrase .deco-lg {
+      font-size: clamp(80px, 12vw, 160px);
+    }
+    .intro-deco-phrase .deco-group:nth-child(2) .deco-lg {
+      color: oklch(58% 0.18 30);
+      opacity: 1;
+    }
+
+    .intro-deco-ring {
+      position: absolute;
+      bottom: 10%;
+      left: -50px;
+      width: 180px;
+      height: 180px;
+      border: 1.5px solid oklch(82% 0.04 40 / 0.18);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .community-intro > *:not(.intro-deco-phrase):not(.intro-deco-ring) {
+      position: relative;
+      z-index: 1;
+    }
+
+    .intro-accent-bar {
+      width: 56px;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-warm));
+      border-radius: 2px;
+      margin-bottom: 40px;
+    }
+
+    .intro-deco-dots {
+      position: absolute;
+      bottom: 30px;
+      right: 40px;
+      display: grid;
+      grid-template-columns: repeat(4, 6px);
+      gap: 10px;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.18;
+    }
+
+    .intro-deco-dots span {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .intro-headline {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(26px, 4vw, 42px);
+      line-height: 1.3;
+      color: var(--fg);
+      margin-bottom: 48px;
+      max-width: 700px;
+      letter-spacing: -0.01em;
+    }
+
+    .intro-headline em {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .intro-subtitle {
+      font-size: clamp(14px, 1.8vw, 17px);
+      color: var(--muted);
+      line-height: 1.75;
+      max-width: 620px;
+      margin-top: -28px;
+      margin-bottom: 40px;
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px 56px;
+    }
+
+    .intro-item {
+      position: relative;
+      padding-left: 20px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .intro-item-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .intro-item-label .label-en {
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .intro-item-label .label-en.en-mission { color: oklch(52% 0.17 25); }
+    .intro-item-label .label-en.en-vision   { color: oklch(50% 0.14 160); }
+    .intro-item-label .label-en.en-values   { color: oklch(48% 0.13 305); }
+
+    .intro-item-text {
+      font-size: clamp(15px, 1.8vw, 17px);
+      color: var(--fg);
+      line-height: 1.8;
+    }
+
+    .intro-item.full-width {
+      grid-column: 1 / -1;
+    }
+
+    .intro-consensus {
+      grid-column: 1 / -1;
+      margin-top: 8px;
+      padding: 32px 36px;
+      background: oklch(94% 0.015 50);
+      border-radius: 10px;
+      border-left: 3px solid var(--accent-warm);
+    }
+
+    .intro-consensus .intro-item-label {
+      color: var(--accent-warm);
+      margin-bottom: 12px;
+    }
+
+    .consensus-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .consensus-list li {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(15px, 1.8vw, 18px);
+      color: var(--fg);
+      line-height: 1.7;
+      padding-left: 18px;
+      position: relative;
+    }
+
+    .consensus-list li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--accent-warm);
+    }
+
+    /* ========== FEATURED (LATEST) ========== */
+    .featured {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 24px 0;
+    }
+
+    .featured-label {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: oklch(92% 0.04 30);
+      padding: 5px 14px;
+      border-radius: 4px;
+      margin-bottom: 20px;
+    }
+
+    .featured-photo {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: visible;
+      position: relative;
+    }
+
+    .featured-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-placeholder {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, oklch(85% 0.03 50), oklch(78% 0.05 40));
+      color: oklch(55% 0.02 50);
+      font-size: 14px;
+      letter-spacing: 0.1em;
+    }
+
+    /* ========== TORN PAPER FRAME (撕纸拼贴) ========== */
+    .torn-frame {
+      position: relative;
+      transform: rotate(-1.2deg);
+      filter: drop-shadow(4px 6px 12px rgba(30,20,10,0.18));
+      width: 100%;
+      height: 100%;
+    }
+
+    .torn-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      clip-path: polygon(
+        0.5% 2.5%, 3% 0.8%, 7% 1.8%, 12% 0.3%, 18% 1.5%, 24% 0.5%, 30% 2%, 36% 0.2%, 42% 1.2%, 48% 0%, 54% 1.8%, 60% 0.6%, 66% 2.2%, 72% 0.4%, 78% 1.6%, 84% 0.8%, 90% 2%, 95% 0.5%, 99.5% 1.5%,
+        99% 6%, 99.8% 12%, 99.2% 18%, 99.7% 25%, 99% 32%, 99.6% 40%, 99.2% 48%, 99.8% 55%, 99.3% 62%, 99.7% 70%, 99.1% 78%, 99.5% 85%, 99.2% 92%, 99.6% 97.5%,
+        97% 99.2%, 92% 98.5%, 86% 99.5%, 80% 98.2%, 74% 99.8%, 68% 98.8%, 62% 99.5%, 55% 98%, 48% 99.6%, 42% 98.5%, 36% 99.8%, 30% 98.2%, 24% 99.5%, 18% 98.8%, 12% 99.2%, 6% 98.5%, 1% 99%,
+        0.8% 94%, 0.2% 88%, 1% 82%, 0.5% 75%, 0.8% 68%, 0.3% 60%, 1.2% 52%, 0.6% 45%, 0.2% 38%, 0.9% 30%, 0.4% 22%, 1% 15%, 0.6% 8%
+      );
+    }
+
+    .torn-frame .tape {
+      position: absolute;
+      width: 80px;
+      height: 28px;
+      background: oklch(88% 0.06 60 / 0.7);
+      border: 1px solid oklch(82% 0.04 50 / 0.3);
+      z-index: 2;
+      backdrop-filter: blur(1px);
+      -webkit-backdrop-filter: blur(1px);
+    }
+
+    .torn-frame .tape-tl { top: -8px; left: 20px; transform: rotate(-18deg); }
+    .torn-frame .tape-br { bottom: 4px; right: 16px; transform: rotate(12deg); }
+
+    /* ========== HANDWRITTEN OVERLAY TEXT ========== */
+    .photo-handwriting {
+      position: absolute;
+      top: 18%;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2.5deg);
+      font-family: 'HuangYiTian', 'Ma Shan Zheng', 'STKaiti', 'KaiTi', cursive;
+      font-weight: normal;
+      font-size: clamp(20px, 3.2vw, 36px);
+      color: oklch(98% 0.005 70);
+      text-shadow:
+        0 1px 4px rgba(30, 20, 10, 0.35),
+        0 0 16px rgba(30, 20, 10, 0.12);
+      letter-spacing: 0.08em;
+      text-align: center;
+      line-height: 1.4;
+      pointer-events: none;
+      z-index: 3;
+      user-select: none;
+      opacity: 0;
+    }
+
+    .photo-handwriting.animate-in {
+      animation: handwriting-enter 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards,
+                 handwriting-sway 4s ease-in-out 1.4s infinite;
+    }
+
+    @keyframes handwriting-enter {
+      0% {
+        opacity: 0;
+        transform: translateX(-50%) rotate(-5deg) translateY(24px) scale(0.88);
+        filter: blur(4px);
+      }
+      50% {
+        opacity: 0.8;
+        filter: blur(0);
+      }
+      100% {
+        opacity: 1;
+        transform: translateX(-50%) rotate(-2.5deg) translateY(0) scale(1);
+        filter: blur(0);
+      }
+    }
+
+    @keyframes handwriting-sway {
+      0%, 100% {
+        transform: translateX(-50%) rotate(-2.5deg) scale(1);
+      }
+      33% {
+        transform: translateX(-50%) rotate(-1.6deg) scale(1.012) translateY(-2px);
+      }
+      66% {
+        transform: translateX(-50%) rotate(-3.2deg) scale(1.006) translateY(1px);
+      }
+    }
+
+    .featured-layout {
+      display: grid;
+      grid-template-columns: 2fr 3fr;
+      gap: 36px;
+      align-items: center;
+      padding-bottom: 40px;
+    }
+
+    .featured-text {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .featured-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(28px, 4vw, 46px);
+      line-height: 1.18;
+      color: var(--fg);
+      margin: 16px 0 14px;
+      letter-spacing: -0.01em;
+    }
+
+    .featured-desc {
+      font-size: clamp(15px, 1.8vw, 18px);
+      color: var(--muted);
+      line-height: 1.75;
+      margin-bottom: 20px;
+    }
+
+    .featured-meta {
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .featured-meta span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ========== DIVIDER ========== */
+    .divider {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .divider-line {
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* ========== ACTIVITY CARDS ========== */
+    .activities {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    .activity-card {
+      display: grid;
+      grid-template-columns: 2fr 3fr;
+      gap: 36px;
+      align-items: center;
+      padding: 88px 0;
+    }
+
+    .activity-card + .activity-card {
+      border-top: 1px solid var(--border);
+    }
+
+    /* Text-left (photo-right) is the default order */
+    .activity-card.text-right .card-text {
+      order: 2;
+    }
+    .activity-card.text-right .activity-photo {
+      order: 1;
+    }
+
+    .card-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .activity-number {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 13px;
+      color: var(--accent);
+      letter-spacing: 0.12em;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .activity-number::after {
+      content: '';
+      flex: 1;
+      max-width: 50px;
+      height: 2px;
+      background: var(--accent);
+      opacity: 0.35;
+    }
+
+    .activity-photo {
+      width: 100%;
+      height: 400px;
+      overflow: visible;
+      position: relative;
+    }
+
+    .activity-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .activity-photo.photo-natural {
+      height: auto;
+    }
+    .activity-photo.photo-natural img {
+      height: auto;
+      object-fit: contain;
+    }
+
+    .activity-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(22px, 3.2vw, 34px);
+      line-height: 1.22;
+      color: var(--fg);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .activity-desc {
+      font-size: clamp(15px, 1.8vw, 17px);
+      color: var(--muted);
+      line-height: 1.75;
+      margin-bottom: 14px;
+    }
+
+    .activity-meta {
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    /* ========== SCROLL REVEAL ========== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ========== FOOTER ========== */
+    .site-footer {
+      text-align: center;
+      padding: 36px 24px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 768px) {
+      .header-inner { padding: 8px 16px; }
+      .site-title { font-size: 13px; letter-spacing: 0.03em; }
+      .logo-mark { width: 30px; height: 30px; }
+
+      .community-intro { padding: 40px 16px 36px; }
+      .intro-headline { font-size: clamp(22px, 6vw, 32px); margin-bottom: 32px; }
+      .intro-grid { grid-template-columns: 1fr; gap: 28px 0; }
+      .intro-consensus { padding: 24px 20px; }
+      .intro-deco-phrase { top: 0; right: 10px; gap: 4px; }
+      .intro-deco-phrase .deco-sm { font-size: clamp(20px, 4vw, 36px); }
+      .intro-deco-phrase .deco-lg { font-size: clamp(56px, 10vw, 110px); }
+      .intro-deco-ring { width: 120px; height: 120px; left: -40px; }
+      .intro-deco-dots { right: 20px; bottom: 20px; }
+      .intro-accent-bar { margin-bottom: 28px; }
+
+      .featured { padding: 24px 16px 0; }
+      .featured-label { font-size: 11px; padding: 4px 10px; }
+      .featured-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .activities { padding: 0 16px 48px; }
+      .activity-card {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        padding: 56px 0;
+      }
+      .activity-card.text-right .card-text { order: 0; }
+      .activity-card.text-right .activity-photo { order: 0; }
+      .activity-photo { height: auto; aspect-ratio: 16 / 9; }
+      .torn-frame { transform: rotate(-0.6deg); }
+      .torn-frame .tape { width: 60px; height: 22px; }
+      .photo-handwriting { font-size: clamp(16px, 4vw, 22px); top: 14%; }
+    }
+
+    @media (max-width: 480px) {
+      .featured-title { font-size: 24px; }
+      .activity-title { font-size: 20px; }
+      .featured-meta { gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-mark"><img src="logo.png" alt="大王圣明商业零售社群"></div>
+      <h1 class="site-title">大王圣明商业零售社群</h1>
+    </div>
+  </header>
+
+  <!-- ===== COMMUNITY INTRO ===== -->
+  <section class="community-intro reveal">
+    <div class="intro-deco-phrase" aria-hidden="true">
+      <span class="deco-group"><span class="deco-sm">取</span><span class="deco-lg">势</span></span>
+      <span class="deco-group"><span class="deco-sm">明</span><span class="deco-lg">道</span></span>
+      <span class="deco-group"><span class="deco-sm">优</span><span class="deco-lg">术</span></span>
+    </div>
+    <div class="intro-deco-ring" aria-hidden="true"></div>
+    <div class="intro-deco-dots" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <h2 class="intro-headline">零售知行中<em>体悟天道</em><br>与志同道合者共成长</h2>
+    <p class="intro-subtitle">长江大王圣明商业零售社群是由赵英明先生发起的一个学习型自组织</p>
+    <div class="intro-accent-bar"></div>
+
+    <div class="intro-grid">
+
+      <div class="intro-item full-width">
+        <div class="intro-item-label">使命<span class="label-en en-mission">Mission</span></div>
+        <p class="intro-item-text">零售知行中体悟天道</p>
+      </div>
+
+      <div class="intro-item full-width">
+        <div class="intro-item-label">愿景<span class="label-en en-vision">Vision</span></div>
+        <p class="intro-item-text">围绕"人、货、场"的学习和实践，一同成长、一同感悟天道、一同成为更好的自己</p>
+      </div>
+
+      <div class="intro-item full-width">
+        <div class="intro-item-label">价值观<span class="label-en en-values">Values</span></div>
+        <p class="intro-item-text">怀热爱之心、行利他之事，共学共进</p>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"><div class="divider-line"></div></div>
+
+  <!-- ===== FEATURED: LATEST ACTIVITY ===== -->
+  <section class="featured reveal">
+    <div class="featured-layout">
+      <div class="featured-text">
+        <span class="featured-label">最新活动</span>
+        <h2 class="featured-title">2026年天台山社群管理年会</h2>
+        <p class="featured-desc">
+          赵老师比喻本次会议是"遵义会议"——为落实社群使命、愿景和价值观，大家展开了激烈讨论。
+        </p>
+        <div class="featured-meta">
+          <span>📅 2026.04.25</span>
+          <span>📍 台州天台山</span>
+          <span>👥 20人参与</span>
+        </div>
+      </div>
+      <div class="featured-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-featured.jpg" alt="2026年天台山社群管理年会活动照片"/>
+        </div>
+        <span class="photo-handwriting" id="featured-handwriting" style="white-space: nowrap;">无目的的目的性是美的存在</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"><div class="divider-line"></div></div>
+
+  <!-- ===== ACTIVITY ARCHIVE ===== -->
+  <section class="activities">
+
+    <!-- 16 -->
+    <article class="activity-card reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.16</div>
+        <h3 class="activity-title">与明同行山海计划——宁夏学子上海行公益活动</h3>
+        <p class="activity-desc">16名宁夏优秀学子来到上海游学，1:1配备导师长期陪伴。</p>
+        <div class="activity-meta">
+          <span>📅 2026.01.19</span>
+          <span>📍 上海</span>
+          <span>👥 38人</span>
+        </div>
+      </div>
+      <div class="activity-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-16b.jpg" alt="宁夏学子上海行公益活动照片"/>
+        </div>
+        <span class="photo-handwriting" id="hw-09" style="white-space: nowrap; top: 8%;">希望你被这个世界爱着</span>
+      </div>
+    </article>
+
+    <!-- 15 -->
+    <article class="activity-card text-right reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.15</div>
+        <h3 class="activity-title">各美其美，美美与共——大王圣明之2025年度复盘大会</h3>
+        <p class="activity-desc">2026年社群工作复盘回顾，2026年工作计划。</p>
+        <div class="activity-meta">
+          <span>📅 2025.12.22</span>
+          <span>📍 上海</span>
+          <span>👥 60人</span>
+        </div>
+      </div>
+      <div class="activity-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-15.jpg" alt="2025年度复盘大会活动照片"/>
+        </div>
+        <span class="photo-handwriting" id="hw-08" style="white-space: nowrap; top: 8%;">集众人之私，成天下之公</span>
+      </div>
+    </article>
+
+    <!-- 14 -->
+    <article class="activity-card reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.14</div>
+        <h3 class="activity-title">美の物語——探索商业文明与美学洞察之日本游学</h3>
+        <p class="activity-desc">侘寂&lt;金之源&gt; &nbsp;幽玄&lt;水之灵&gt; &nbsp;物哀&lt;火之祭&gt;</p>
+        <div class="activity-meta">
+          <span>📅 2025.10.19—25</span>
+          <span>📍 大阪·京都·滋贺·轻井泽·山梨·东京</span>
+          <span>👥 42人</span>
+        </div>
+      </div>
+      <div class="activity-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-14.jpg" alt="美の物語——日本游学活动照片"/>
+        </div>
+        <span class="photo-handwriting" id="hw-07">美の物語</span>
+      </div>
+    </article>
+
+    <!-- 06 -->
+    <article class="activity-card text-right reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.13</div>
+        <h3 class="activity-title">与明同行之成都都江堰研学</h3>
+        <p class="activity-desc">一起探索都江堰遇湾截角、逢正抽心的哲学奥秘。</p>
+        <div class="activity-meta">
+          <span>📅 2025.07.25—27</span>
+          <span>📍 都江堰</span>
+          <span>👥 20人</span>
+        </div>
+      </div>
+      <div class="activity-photo" style="height: auto; overflow: hidden;">
+        <div class="torn-frame" style="height: auto;">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-13.jpg" alt="都江堰之行活动照片" style="height: auto; object-fit: unset;"/>
+        </div>
+        <span class="photo-handwriting" id="hw-13" style="white-space: nowrap;">深淘滩，低作堰</span>
+      </div>
+    </article>
+
+    <!-- 12 -->
+    <article class="activity-card text-right reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.12</div>
+        <h3 class="activity-title">探索商业零售EXPLORE RETAIL BUSINESS 研学之行</h3>
+        <p class="activity-desc">IP展、创趣场、泡泡玛特、City Walk、趁热集合、大人糖</p>
+        <div class="activity-meta">
+          <span>📅 2025.03.22—23</span>
+          <span>📍 上海</span>
+          <span>👥 47人</span>
+        </div>
+      </div>
+      <div class="activity-photo" style="height: auto; overflow: hidden;">
+        <div class="torn-frame" style="height: auto;">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-04.jpg" alt="探索商业零售研学之行活动照片" style="height: auto; object-fit: unset;"/>
+        </div>
+        <span class="photo-handwriting" id="hw-12" style="white-space: nowrap;">六经注我</span>
+      </div>
+    </article>
+
+    <!-- 11 -->
+    <article class="activity-card text-right reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.11</div>
+        <h3 class="activity-title"><span style="color:#2E8B7A;">静</span> <span style="color:#B8643A;">敬</span> <span style="color:#8B3A62;">镜</span> <span style="color:#5B68A0;">境</span>——探索商业文明与零售洞察之日本游学</h3>
+        <p class="activity-desc">京都大德寺大仙院、三十三间堂、金刚组、龟甲万、优衣库、堂吉诃德、麻布台Hills、松下政经塾</p>
+        <div class="activity-meta">
+          <span>📅 2024.12.15—21</span>
+          <span>📍 大阪·京都·东京</span>
+          <span>👥 37人</span>
+        </div>
+      </div>
+      <div class="activity-photo" style="height: auto; overflow: hidden;">
+        <div class="torn-frame" style="height: auto;">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-11.jpg" alt="静敬镜境——日本游学活动照片" style="height: auto; object-fit: unset;"/>
+        </div>
+        <span class="photo-handwriting" id="hw-11">静 敬 镜 境</span>
+      </div>
+    </article>
+
+    <!-- 10 -->
+    <article class="activity-card reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.10</div>
+        <h3 class="activity-title">「去有风的地方」上海临港商业新业态研学</h3>
+        <p class="activity-desc">滴水湖文旅体验之耀雪冰雪世界娱雪项目体验、导师及特约教授私房课堂、团队领导力拓展之帆船</p>
+        <div class="activity-meta">
+          <span>📅 2024.09.07—08</span>
+          <span>📍 上海滴水湖</span>
+          <span>👥 59人</span>
+        </div>
+      </div>
+      <div class="activity-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-10.jpg" alt="「去有风的地方」上海临港商业新业态研学活动照片"/>
+        </div>
+        <span class="photo-handwriting" id="hw-10" style="white-space: nowrap">身在其中，这就是属于你自己的游戏</span>
+      </div>
+    </article>
+
+    <!-- 09 -->
+    <article class="activity-card reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.09</div>
+        <h3 class="activity-title">老手死于趋势 新手死于常识——长沙游学记</h3>
+        <p class="activity-desc">茶颜悦色、步步高、文和友、柠季、盘子女人坊</p>
+        <div class="activity-meta">
+          <span>📅 2024.04.13—14</span>
+          <span>📍 长沙</span>
+          <span>👥 36人</span>
+        </div>
+      </div>
+      <div class="activity-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-09.jpg" alt="老手死于趋势 新手死于常识——长沙游学记活动照片"/>
+        </div>
+        <span class="photo-handwriting" id="hw-c09">常识、趋势</span>
+      </div>
+    </article>
+
+    <!-- 08 -->
+    <article class="activity-card text-right reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.08</div>
+        <h3 class="activity-title">MCN是零售的渠道突围，还是颠覆式创新？</h3>
+        <p class="activity-desc">走近顶级MCN机构：遥望科技&amp;无忧传媒</p>
+        <div class="activity-meta">
+          <span>📅 2024.01.13—14</span>
+          <span>📍 杭州</span>
+          <span>👥 38人</span>
+        </div>
+      </div>
+      <div class="activity-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-08.jpg" alt="MCN是零售的渠道突围还是颠覆式创新活动照片"/>
+        </div>
+        <span class="photo-handwriting" id="hw-c08">破界而生</span>
+      </div>
+    </article>
+
+    <!-- 07 -->
+    <article class="activity-card reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.07</div>
+        <h3 class="activity-title">苟日新 又日新 日日新——关于企业创新与变革的一些思考之深圳游学</h3>
+        <p class="activity-desc">玛丝菲尔、南头古镇</p>
+        <div class="activity-meta">
+          <span>📅 2023.09.13—14</span>
+          <span>📍 深圳</span>
+          <span>👥 27人</span>
+        </div>
+      </div>
+      <div class="activity-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-07.jpg" alt="苟日新 又日新 日日新——深圳游学活动照片"/>
+        </div>
+        <span class="photo-handwriting" id="hw-c07">苟日新 日日新</span>
+      </div>
+    </article>
+
+    <!-- 06 -->
+    <article class="activity-card text-right reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.06</div>
+        <h3 class="activity-title">河南零售与文化产业标杆深度游学</h3>
+        <p class="activity-desc">走近胖东来、瑞贝卡、只有河南</p>
+        <div class="activity-meta">
+          <span>📅 2023.05.20—21</span>
+          <span>📍 郑州·许昌</span>
+          <span>👥 28人</span>
+        </div>
+      </div>
+      <div class="activity-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-06.jpg" alt="河南零售与文化产业标杆深度游学活动照片"/>
+        </div>
+        <span class="photo-handwriting" id="hw-c06" style="white-space: nowrap; top: 8%;">爱与自由</span>
+      </div>
+    </article>
+
+    <!-- 05 -->
+    <article class="activity-card reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.05</div>
+        <h3 class="activity-title">三年大疫后的商业零售与中国经济</h3>
+        <p class="activity-desc">走近"Regular源野、成都SKP、青年磁场COSMO"</p>
+        <div class="activity-meta">
+          <span>📅 2023.02.11—12</span>
+          <span>📍 成都</span>
+          <span>👥 21人</span>
+        </div>
+      </div>
+      <div class="activity-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-05.jpg" alt="三年大疫后的商业零售与中国经济活动照片"/>
+        </div>
+        <span class="photo-handwriting" id="hw-c05" style="white-space: nowrap;">20级、21级会师成都</span>
+      </div>
+    </article>
+
+    <!-- 04 -->
+    <article class="activity-card text-right reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.04</div>
+        <h3 class="activity-title">生活方式重新定义商业零售</h3>
+        <p class="activity-desc">走近"武商梦时代"和"顽徒奶茶"</p>
+        <div class="activity-meta">
+          <span>📅 2022.11.19—20</span>
+          <span>📍 武汉</span>
+          <span>👥 38人</span>
+        </div>
+      </div>
+      <div class="activity-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-04b.jpg" alt="生活方式重新定义商业零售"/>
+        </div>
+        <span class="photo-handwriting" id="hw-c04" style="white-space: nowrap;">大圣归来</span>
+      </div>
+    </article>
+
+    <!-- 03 -->
+    <article class="activity-card text-right reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.03</div>
+        <h3 class="activity-title">科技农业与乡创经济</h3>
+        <p class="activity-desc">走进Anyway农场与惠南乡村</p>
+        <div class="activity-meta">
+          <span>📅 2022.10.15—16</span>
+          <span>📍 上海</span>
+          <span>👥 27人</span>
+        </div>
+      </div>
+      <div class="activity-photo photo-natural">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-03.jpg" alt="科技农业与乡创经济">
+        </div>
+        <span class="photo-handwriting" id="hw-c03" style="white-space: nowrap;">露营⛺️Party</span>
+      </div>
+    </article>
+
+    <!-- 02 -->
+    <article class="activity-card reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.02</div>
+        <h3 class="activity-title">品牌如何做生意</h3>
+        <p class="activity-desc">七大讨论维度：品牌的渠道选择、商品性价比、品牌认知推广、商品的品类扩充、供应链优化、精细化运营、组织效率的提升</p>
+        <div class="activity-meta">
+          <span>📅 2022.01.21</span>
+          <span>📍 上海</span>
+          <span>👥 11人</span>
+        </div>
+      </div>
+      <div class="activity-photo">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-02.jpg" alt="品牌如何做生意">
+        </div>
+        <span class="photo-handwriting" id="hw-c02" style="white-space: nowrap; top: 8%;">认真讲课的赵老师</span>
+      </div>
+    </article>
+
+    <!-- 01 -->
+    <article class="activity-card reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.01</div>
+        <h3 class="activity-title">线下零售探访之瑞虹天地太阳宫</h3>
+        <p class="activity-desc">商品观察、功能观察、人流观察</p>
+        <div class="activity-meta">
+          <span>📅 2021.11.19</span>
+          <span>📍 上海</span>
+          <span>👥 13人</span>
+        </div>
+      </div>
+      <div class="activity-photo photo-natural">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-01b.jpg" alt="线下零售探访之瑞虹天地太阳宫活动照片"/>
+          <span class="photo-handwriting" id="hw-c01" style="white-space: nowrap; top: 8%;">温暖的十一月</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- 01 -->
+    <article class="activity-card text-right reveal">
+      <div class="card-text">
+        <div class="activity-number">NO.00</div>
+        <h3 class="activity-title">社群创立·首次聚会</h3>
+        <p class="activity-desc">2021年10月29日，长江商学院MBA2020级上海班的6名同学有幸成为赵老师第一批弟子，成为"大王圣明"初始社群。此后2021级、2022级弟子陆续加入，越来越多热衷零售、热爱赵老师的同学汇聚在一起。</p>
+        <div class="activity-meta">
+          <span>📅 2021.10.29</span>
+          <span>📍 上海</span>
+          <span>👥 7人</span>
+        </div>
+      </div>
+      <div class="activity-photo photo-natural">
+        <div class="torn-frame">
+          <div class="tape tape-tl"></div>
+          <div class="tape tape-br"></div>
+          <img src="activity-01.jpg" alt="社群创立·首次聚会">
+        </div>
+        <span class="photo-handwriting" id="hw-c00" style="white-space: nowrap; top: 8%;">学贵得师，亦贵得友</span>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    @大王圣明商业零售社群
+  </footer>
+
+  <script>
+    // Scroll reveal
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(function (el) {
+      observer.observe(el);
+    });
+
+    // Handwriting animation trigger — observe all handwriting elements
+    var hwElements = document.querySelectorAll('.photo-handwriting');
+    if (hwElements.length > 0) {
+      var hwObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animate-in');
+            hwObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.3 });
+      hwElements.forEach(function (el) { hwObserver.observe(el); });
+    }
+  </script>
+</body>
+</html>

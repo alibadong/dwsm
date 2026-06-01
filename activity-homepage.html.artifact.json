@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "大王圣明商业零售社群 · 活动记录主页",
+  "entry": "activity-homepage.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-05-31T03:37:33.730Z",
+  "updatedAt": "2026-05-31T03:37:33.734Z",
+  "metadata": {
+    "identifier": "activity-homepage",
+    "artifactType": "text/html",
+    "inferred": false
+  }
+}
