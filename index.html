@@ -5,13 +5,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>大王圣明商业零售社群 · 活动记录</title>
+  <link rel="preload" href="huangyitian-subset.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@700;900&display=swap" rel="stylesheet">
   <style>
     @font-face {
       font-family: 'HuangYiTian';
-      src: url('mpttgbxi-黄怡甜手写体.ttf') format('truetype');
+      src: url('huangyitian-subset.woff2') format('woff2');
       font-weight: normal;
       font-style: normal;
       font-display: swap;
@@ -540,6 +541,9 @@
     .activity-photo.photo-natural {
       height: auto;
     }
+    .activity-photo.photo-natural .torn-frame {
+      height: auto;
+    }
     .activity-photo.photo-natural img {
       height: auto;
       object-fit: contain;
@@ -707,7 +711,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-featured.jpg" alt="2026年天台山社群管理年会活动照片"/>
+          <img src="activity-featured.jpg" alt="2026年天台山社群管理年会活动照片" fetchpriority="high" decoding="async">
         </div>
         <span class="photo-handwriting" id="featured-handwriting" style="white-space: nowrap;">无目的的目的性是美的存在</span>
       </div>
@@ -735,7 +739,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-16b.jpg" alt="宁夏学子上海行公益活动照片"/>
+          <img src="activity-16b.jpg" alt="宁夏学子上海行公益活动照片" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-09" style="white-space: nowrap; top: 8%;">希望你被这个世界爱着</span>
       </div>
@@ -753,11 +757,11 @@
           <span>👥 60人</span>
         </div>
       </div>
-      <div class="activity-photo">
+      <div class="activity-photo photo-natural">
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-15.jpg" alt="2025年度复盘大会活动照片"/>
+          <img src="activity-15.jpg" alt="2025年度复盘大会活动照片" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-08" style="white-space: nowrap; top: 8%;">集众人之私，成天下之公</span>
       </div>
@@ -779,7 +783,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-14.jpg" alt="美の物語——日本游学活动照片"/>
+          <img src="activity-14.jpg" alt="美の物語——日本游学活动照片" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-07">美の物語</span>
       </div>
@@ -801,7 +805,7 @@
         <div class="torn-frame" style="height: auto;">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-13.jpg" alt="都江堰之行活动照片" style="height: auto; object-fit: unset;"/>
+          <img src="activity-13.jpg" alt="都江堰之行活动照片" style="height: auto; object-fit: unset;" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-13" style="white-space: nowrap;">深淘滩，低作堰</span>
       </div>
@@ -823,7 +827,7 @@
         <div class="torn-frame" style="height: auto;">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-04.jpg" alt="探索商业零售研学之行活动照片" style="height: auto; object-fit: unset;"/>
+          <img src="activity-04.jpg" alt="探索商业零售研学之行活动照片" style="height: auto; object-fit: unset;" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-12" style="white-space: nowrap;">六经注我</span>
       </div>
@@ -845,7 +849,7 @@
         <div class="torn-frame" style="height: auto;">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-11.jpg" alt="静敬镜境——日本游学活动照片" style="height: auto; object-fit: unset;"/>
+          <img src="activity-11.jpg" alt="静敬镜境——日本游学活动照片" style="height: auto; object-fit: unset;" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-11">静 敬 镜 境</span>
       </div>
@@ -867,7 +871,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-10.jpg" alt="「去有风的地方」上海临港商业新业态研学活动照片"/>
+          <img src="activity-10.jpg" alt="「去有风的地方」上海临港商业新业态研学活动照片" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-10" style="white-space: nowrap">身在其中，这就是属于你自己的游戏</span>
       </div>
@@ -889,7 +893,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-09.jpg" alt="老手死于趋势 新手死于常识——长沙游学记活动照片"/>
+          <img src="activity-09.jpg" alt="老手死于趋势 新手死于常识——长沙游学记活动照片" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-c09">常识、趋势</span>
       </div>
@@ -911,7 +915,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-08.jpg" alt="MCN是零售的渠道突围还是颠覆式创新活动照片"/>
+          <img src="activity-08.jpg" alt="MCN是零售的渠道突围还是颠覆式创新活动照片" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-c08">破界而生</span>
       </div>
@@ -933,7 +937,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-07.jpg" alt="苟日新 又日新 日日新——深圳游学活动照片"/>
+          <img src="activity-07.jpg" alt="苟日新 又日新 日日新——深圳游学活动照片" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-c07">苟日新 日日新</span>
       </div>
@@ -951,11 +955,11 @@
           <span>👥 28人</span>
         </div>
       </div>
-      <div class="activity-photo">
+      <div class="activity-photo photo-natural">
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-06.jpg" alt="河南零售与文化产业标杆深度游学活动照片"/>
+          <img src="activity-06.jpg" alt="河南零售与文化产业标杆深度游学活动照片" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-c06" style="white-space: nowrap; top: 8%;">爱与自由</span>
       </div>
@@ -977,7 +981,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-05.jpg" alt="三年大疫后的商业零售与中国经济活动照片"/>
+          <img src="activity-05.jpg" alt="三年大疫后的商业零售与中国经济活动照片" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-c05" style="white-space: nowrap;">20级、21级会师成都</span>
       </div>
@@ -995,11 +999,11 @@
           <span>👥 38人</span>
         </div>
       </div>
-      <div class="activity-photo">
+      <div class="activity-photo photo-natural">
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-04b.jpg" alt="生活方式重新定义商业零售"/>
+          <img src="activity-04b.jpg" alt="生活方式重新定义商业零售" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-c04" style="white-space: nowrap;">大圣归来</span>
       </div>
@@ -1021,7 +1025,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-03.jpg" alt="科技农业与乡创经济">
+          <img src="activity-03.jpg" alt="科技农业与乡创经济" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-c03" style="white-space: nowrap;">露营⛺️Party</span>
       </div>
@@ -1043,7 +1047,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-02.jpg" alt="品牌如何做生意">
+          <img src="activity-02.jpg" alt="品牌如何做生意" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-c02" style="white-space: nowrap; top: 8%;">认真讲课的赵老师</span>
       </div>
@@ -1065,7 +1069,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-01b.jpg" alt="线下零售探访之瑞虹天地太阳宫活动照片"/>
+          <img src="activity-01b.jpg" alt="线下零售探访之瑞虹天地太阳宫活动照片" loading="lazy" decoding="async">
           <span class="photo-handwriting" id="hw-c01" style="white-space: nowrap; top: 8%;">温暖的十一月</span>
         </div>
       </div>
@@ -1087,7 +1091,7 @@
         <div class="torn-frame">
           <div class="tape tape-tl"></div>
           <div class="tape tape-br"></div>
-          <img src="activity-01.jpg" alt="社群创立·首次聚会">
+          <img src="activity-01.jpg" alt="社群创立·首次聚会" loading="lazy" decoding="async">
         </div>
         <span class="photo-handwriting" id="hw-c00" style="white-space: nowrap; top: 8%;">学贵得师，亦贵得友</span>
       </div>
